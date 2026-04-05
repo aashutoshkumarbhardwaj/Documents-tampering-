@@ -1,0 +1,24 @@
+import os
+
+class Config(object):
+    DEBUG=False
+    Testing=False
+
+    basedir=os.path.abspath(os.path.dirname(__file__))
+
+    SECRET_KEY=''
+
+    UPLOAD_FOLDER=""
+
+    SESSION_COOKIE_SECURE=True
+    DEFAULT_THEME=None
+
+class DevelopmentConfig(Config):
+    DEBUG=True
+    SESSION_COOKIE_SECURE=False
+
+class DebugConfig(Config):
+    DEBUG=False
+
+    
+

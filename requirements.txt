@@ -1,0 +1,7 @@
+Flask
+imutils
+keras
+opencv-python
+pillow
+tensorflow
+scikit-image
